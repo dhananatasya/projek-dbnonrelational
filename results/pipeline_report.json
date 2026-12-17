@@ -1,0 +1,94 @@
+{
+  "csv_file": "data\\2019-10-01_subset.csv",
+  "ttl_policy_seconds": 3600,
+  "load_stats": {
+    "total_rows_read": 142414,
+    "valid_events": 142408,
+    "skipped_null_session": 6,
+    "skipped_invalid_event_type": 0
+  },
+  "first_import": {
+    "events_submitted": 142408,
+    "events_applied": 142408,
+    "events_skipped_idempotent": 0,
+    "sessions_created_or_updated": 29361,
+    "out_of_order_replays": 0,
+    "elapsed_seconds": 14.0475
+  },
+  "second_idempotent_replay": {
+    "events_submitted": 142408,
+    "events_applied": 0,
+    "events_skipped_idempotent": 142408,
+    "sessions_created_or_updated": 0,
+    "out_of_order_replays": 0,
+    "elapsed_seconds": 0.872
+  },
+  "redis_memory": {
+    "used_memory_bytes": 335956344,
+    "used_memory_human": "320.39M",
+    "used_memory_peak_human": "320.45M",
+    "dbsize_keys": 174553
+  },
+  "analytics": {
+    "total_sessions": 29361,
+    "sessions_with_purchase": 1019,
+    "sessions_without_purchase_with_cart": 8407,
+    "sessions_browse_only": 19935,
+    "sessions_without_purchase_total": 28342,
+    "purchase_session_ratio": 0.034706,
+    "purchase_session_pct": 3.47,
+    "event_summary": {
+      "total_events": 142408,
+      "cart_events": 46910,
+      "remove_from_cart_events": 25813,
+      "purchase_events": 8476,
+      "view_events": 61209,
+      "invalid_price_events": 1,
+      "last_csv_rows_read": 142414,
+      "last_csv_skipped_null_session": 6,
+      "last_csv_skipped_invalid_type": 0
+    },
+    "top_carted_products": [
+      {
+        "product_id": 5685798,
+        "cart_add_count": 240
+      },
+      {
+        "product_id": 5802432,
+        "cart_add_count": 203
+      },
+      {
+        "product_id": 5688124,
+        "cart_add_count": 152
+      },
+      {
+        "product_id": 5836522,
+        "cart_add_count": 144
+      },
+      {
+        "product_id": 5700037,
+        "cart_add_count": 129
+      },
+      {
+        "product_id": 5849033,
+        "cart_add_count": 114
+      },
+      {
+        "product_id": 5854897,
+        "cart_add_count": 111
+      },
+      {
+        "product_id": 5841799,
+        "cart_add_count": 106
+      },
+      {
+        "product_id": 5751422,
+        "cart_add_count": 101
+      },
+      {
+        "product_id": 5751383,
+        "cart_add_count": 91
+      }
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "total_source_sessions": 29361,
+  "checked_sessions_in_redis": 29360,
+  "missing_in_redis": 1,
+  "session_mismatch_count": 1,
+  "session_match_rate_pct": 99.9932,
+  "analytics_match": true,
+  "analytics_diffs": [],
+  "sample_mismatches": [
+    {
+      "user_session": "29ecbc09-1104-4055-ac4e-7b4b498521b0",
+      "reason": "missing_in_redis"
+    }
+  ],
+  "ground_truth_analytics": {
+    "total_sessions": 29361,
+    "sessions_with_purchase": 1019,
+    "sessions_without_purchase_with_cart": 8407,
+    "sessions_browse_only": 19935,
+    "sessions_without_purchase_total": 28342,
+    "purchase_session_ratio": 0.034706,
+    "purchase_session_pct": 3.47,
+    "total_reconstructed_cart_value": 220811.28,
+    "no_purchase_with_cart_value": 193773.01,
+    "event_summary": {
+      "total_events": 142408,
+      "view_events": 61209,
+      "cart_events": 46910,
+      "remove_from_cart_events": 25813,
+      "purchase_events": 8476,
+      "orphan_remove_events": 18549,
+      "invalid_price_events": 1,
+      "last_csv_rows_read": 142414,
+      "last_csv_skipped_null_session": 6,
+      "last_csv_skipped_invalid_type": 0
+    },
+    "top_carted_products": [
+      {
+        "product_id": 5685798,
+        "cart_add_count": 240
+      },
+      {
+        "product_id": 5802432,
+        "cart_add_count": 203
+      },
+      {
+        "product_id": 5688124,
+        "cart_add_count": 152
+      },
+      {
+        "product_id": 5836522,
+        "cart_add_count": 144
+      },
+      {
+        "product_id": 5700037,
+        "cart_add_count": 129
+      },
+      {
+        "product_id": 5849033,
+        "cart_add_count": 114
+      },
+      {
+        "product_id": 5854897,
+        "cart_add_count": 111
+      },
+      {
+        "product_id": 5841799,
+        "cart_add_count": 106
+      },
+      {
+        "product_id": 5751422,
+        "cart_add_count": 101
+      },
+      {
+        "product_id": 5751383,
+        "cart_add_count": 91
+      }
+    ]
+  },
+  "redis_analytics": {
+    "total_sessions": 29361,
+    "sessions_with_purchase": 1019,
+    "sessions_without_purchase_with_cart": 8407,
+    "sessions_browse_only": 19935,
+    "sessions_without_purchase_total": 28342,
+    "purchase_session_ratio": 0.034706,
+    "purchase_session_pct": 3.47,
+    "event_summary": {
+      "total_events": 142408,
+      "cart_events": 46910,
+      "remove_from_cart_events": 25813,
+      "purchase_events": 8476,
+      "view_events": 61209,
+      "invalid_price_events": 1,
+      "last_csv_rows_read": 142414,
+      "last_csv_skipped_null_session": 6,
+      "last_csv_skipped_invalid_type": 0
+    },
+    "top_carted_products": [
+      {
+        "product_id": 5685798,
+        "cart_add_count": 240
+      },
+      {
+        "product_id": 5802432,
+        "cart_add_count": 203
+      },
+      {
+        "product_id": 5688124,
+        "cart_add_count": 152
+      },
+      {
+        "product_id": 5836522,
+        "cart_add_count": 144
+      },
+      {
+        "product_id": 5700037,
+        "cart_add_count": 129
+      },
+      {
+        "product_id": 5849033,
+        "cart_add_count": 114
+      },
+      {
+        "product_id": 5854897,
+        "cart_add_count": 111
+      },
+      {
+        "product_id": 5841799,
+        "cart_add_count": 106
+      },
+      {
+        "product_id": 5751422,
+        "cart_add_count": 101
+      },
+      {
+        "product_id": 5751383,
+        "cart_add_count": 91
+      }
+    ]
+  }
+}

@@ -1,0 +1,505 @@
+{
+  "files": [
+    {
+      "file": "2019-Oct.csv",
+      "size_bytes": 482542278,
+      "schema": {
+        "event_time": "String",
+        "event_type": "String",
+        "product_id": "Int64",
+        "category_id": "Int64",
+        "category_code": "String",
+        "brand": "String",
+        "price": "Float64",
+        "user_id": "Int64",
+        "user_session": "String"
+      },
+      "summary": {
+        "total_rows": 4102283,
+        "min_event_time": "2019-10-01 00:00:00 UTC",
+        "max_event_time": "2019-10-31 23:59:54 UTC",
+        "unique_users": 399664,
+        "unique_sessions": 873960,
+        "unique_products": 41899,
+        "min_price": -79.37,
+        "max_price": 307.6,
+        "negative_price_rows": 20,
+        "zero_price_rows": 6066
+      },
+      "null_counts": {
+        "event_time": 0,
+        "event_type": 0,
+        "product_id": 0,
+        "category_id": 0,
+        "category_code": 4034806,
+        "brand": 1659261,
+        "price": 0,
+        "user_id": 0,
+        "user_session": 637
+      },
+      "event_types": {
+        "view": 1862164,
+        "cart": 1232385,
+        "remove_from_cart": 762110,
+        "purchase": 245624
+      },
+      "daily_breakdown": [
+        {
+          "date": "2019-10-01",
+          "rows": 142414,
+          "sessions": 29361,
+          "view": 61209,
+          "cart": 46916,
+          "remove_from_cart": 25813,
+          "purchase": 8476
+        },
+        {
+          "date": "2019-10-02",
+          "rows": 201068,
+          "sessions": 44113,
+          "view": 76497,
+          "cart": 89124,
+          "remove_from_cart": 26347,
+          "purchase": 9100
+        },
+        {
+          "date": "2019-10-03",
+          "rows": 124847,
+          "sessions": 26654,
+          "view": 56934,
+          "cart": 35745,
+          "remove_from_cart": 23303,
+          "purchase": 8865
+        },
+        {
+          "date": "2019-10-04",
+          "rows": 115612,
+          "sessions": 24165,
+          "view": 53674,
+          "cart": 31347,
+          "remove_from_cart": 23029,
+          "purchase": 7562
+        },
+        {
+          "date": "2019-10-05",
+          "rows": 106343,
+          "sessions": 22899,
+          "view": 49411,
+          "cart": 31201,
+          "remove_from_cart": 19791,
+          "purchase": 5940
+        },
+        {
+          "date": "2019-10-06",
+          "rows": 187383,
+          "sessions": 40580,
+          "view": 72916,
+          "cart": 81376,
+          "remove_from_cart": 25826,
+          "purchase": 7265
+        },
+        {
+          "date": "2019-10-07",
+          "rows": 181451,
+          "sessions": 39378,
+          "view": 75899,
+          "cart": 66954,
+          "remove_from_cart": 29222,
+          "purchase": 9376
+        },
+        {
+          "date": "2019-10-08",
+          "rows": 148944,
+          "sessions": 32163,
+          "view": 64948,
+          "cart": 47364,
+          "remove_from_cart": 28028,
+          "purchase": 8604
+        },
+        {
+          "date": "2019-10-09",
+          "rows": 139901,
+          "sessions": 30808,
+          "view": 65433,
+          "cart": 37991,
+          "remove_from_cart": 28013,
+          "purchase": 8464
+        },
+        {
+          "date": "2019-10-10",
+          "rows": 132634,
+          "sessions": 29013,
+          "view": 60949,
+          "cart": 36620,
+          "remove_from_cart": 26948,
+          "purchase": 8117
+        },
+        {
+          "date": "2019-10-11",
+          "rows": 119195,
+          "sessions": 26735,
+          "view": 57104,
+          "cart": 31451,
+          "remove_from_cart": 23718,
+          "purchase": 6922
+        },
+        {
+          "date": "2019-10-12",
+          "rows": 111166,
+          "sessions": 23680,
+          "view": 52637,
+          "cart": 30480,
+          "remove_from_cart": 21618,
+          "purchase": 6431
+        },
+        {
+          "date": "2019-10-13",
+          "rows": 116755,
+          "sessions": 24599,
+          "view": 53938,
+          "cart": 33367,
+          "remove_from_cart": 22362,
+          "purchase": 7088
+        },
+        {
+          "date": "2019-10-14",
+          "rows": 133258,
+          "sessions": 28519,
+          "view": 62188,
+          "cart": 37722,
+          "remove_from_cart": 25344,
+          "purchase": 8004
+        },
+        {
+          "date": "2019-10-15",
+          "rows": 130030,
+          "sessions": 27351,
+          "view": 59861,
+          "cart": 37521,
+          "remove_from_cart": 24349,
+          "purchase": 8299
+        },
+        {
+          "date": "2019-10-16",
+          "rows": 136043,
+          "sessions": 28674,
+          "view": 63004,
+          "cart": 38408,
+          "remove_from_cart": 25535,
+          "purchase": 9096
+        },
+        {
+          "date": "2019-10-17",
+          "rows": 133870,
+          "sessions": 29302,
+          "view": 61975,
+          "cart": 37136,
+          "remove_from_cart": 25523,
+          "purchase": 9236
+        },
+        {
+          "date": "2019-10-18",
+          "rows": 119073,
+          "sessions": 26641,
+          "view": 57520,
+          "cart": 31044,
+          "remove_from_cart": 22589,
+          "purchase": 7920
+        },
+        {
+          "date": "2019-10-19",
+          "rows": 104300,
+          "sessions": 23400,
+          "view": 49687,
+          "cart": 27626,
+          "remove_from_cart": 20923,
+          "purchase": 6064
+        },
+        {
+          "date": "2019-10-20",
+          "rows": 114682,
+          "sessions": 25468,
+          "view": 52728,
+          "cart": 31843,
+          "remove_from_cart": 23275,
+          "purchase": 6836
+        },
+        {
+          "date": "2019-10-21",
+          "rows": 139662,
+          "sessions": 30631,
+          "view": 63882,
+          "cart": 39921,
+          "remove_from_cart": 26987,
+          "purchase": 8872
+        },
+        {
+          "date": "2019-10-22",
+          "rows": 136370,
+          "sessions": 29344,
+          "view": 62447,
+          "cart": 37443,
+          "remove_from_cart": 27837,
+          "purchase": 8643
+        },
+        {
+          "date": "2019-10-23",
+          "rows": 133764,
+          "sessions": 28360,
+          "view": 61594,
+          "cart": 37351,
+          "remove_from_cart": 26105,
+          "purchase": 8714
+        },
+        {
+          "date": "2019-10-24",
+          "rows": 129841,
+          "sessions": 27798,
+          "view": 59668,
+          "cart": 35715,
+          "remove_from_cart": 25679,
+          "purchase": 8779
+        },
+        {
+          "date": "2019-10-25",
+          "rows": 111774,
+          "sessions": 26142,
+          "view": 52941,
+          "cart": 31214,
+          "remove_from_cart": 20595,
+          "purchase": 7024
+        },
+        {
+          "date": "2019-10-26",
+          "rows": 109133,
+          "sessions": 24222,
+          "view": 51364,
+          "cart": 30590,
+          "remove_from_cart": 21884,
+          "purchase": 5295
+        },
+        {
+          "date": "2019-10-27",
+          "rows": 127318,
+          "sessions": 25389,
+          "view": 57408,
+          "cart": 36209,
+          "remove_from_cart": 25885,
+          "purchase": 7816
+        },
+        {
+          "date": "2019-10-28",
+          "rows": 132132,
+          "sessions": 29521,
+          "view": 63197,
+          "cart": 36515,
+          "remove_from_cart": 24054,
+          "purchase": 8366
+        },
+        {
+          "date": "2019-10-29",
+          "rows": 134769,
+          "sessions": 30129,
+          "view": 64004,
+          "cart": 37444,
+          "remove_from_cart": 24849,
+          "purchase": 8472
+        },
+        {
+          "date": "2019-10-30",
+          "rows": 125597,
+          "sessions": 28365,
+          "view": 59665,
+          "cart": 35289,
+          "remove_from_cart": 22708,
+          "purchase": 7935
+        },
+        {
+          "date": "2019-10-31",
+          "rows": 122954,
+          "sessions": 26708,
+          "view": 57482,
+          "cart": 33458,
+          "remove_from_cart": 23971,
+          "purchase": 8043
+        }
+      ]
+    },
+    {
+      "file": "2019-Nov.csv",
+      "size_bytes": 545839412,
+      "schema": {
+        "event_time": "String",
+        "event_type": "String",
+        "product_id": "Int64",
+        "category_id": "Int64",
+        "category_code": "String",
+        "brand": "String",
+        "price": "Float64",
+        "user_id": "Int64",
+        "user_session": "String"
+      },
+      "summary": {
+        "total_rows": 4635837,
+        "min_event_time": "2019-11-01 00:00:02 UTC",
+        "max_event_time": "2019-11-30 23:59:58 UTC",
+        "unique_users": 368232,
+        "unique_sessions": 942022,
+        "unique_products": 43419,
+        "min_price": -79.37,
+        "max_price": 327.78,
+        "negative_price_rows": 17,
+        "zero_price_rows": 11625
+      },
+      "null_counts": {
+        "event_time": 0,
+        "event_type": 0,
+        "product_id": 0,
+        "category_id": 0,
+        "category_code": 4560089,
+        "brand": 1986029,
+        "price": 0,
+        "user_id": 0,
+        "user_session": 813
+      },
+      "event_types": {
+        "view": 2076132,
+        "cart": 1311807,
+        "remove_from_cart": 925481,
+        "purchase": 322417
+      }
+    },
+    {
+      "file": "2019-Dec.csv",
+      "size_bytes": 415302972,
+      "schema": {
+        "event_time": "String",
+        "event_type": "String",
+        "product_id": "Int64",
+        "category_id": "Int64",
+        "category_code": "String",
+        "brand": "String",
+        "price": "Float64",
+        "user_id": "Int64",
+        "user_session": "String"
+      },
+      "summary": {
+        "total_rows": 3533286,
+        "min_event_time": "2019-12-01 00:00:00 UTC",
+        "max_event_time": "2019-12-31 23:59:57 UTC",
+        "unique_users": 370154,
+        "unique_sessions": 839812,
+        "unique_products": 44624,
+        "min_price": -79.37,
+        "max_price": 327.78,
+        "negative_price_rows": 18,
+        "zero_price_rows": 7589
+      },
+      "null_counts": {
+        "event_time": 0,
+        "event_type": 0,
+        "product_id": 0,
+        "category_id": 0,
+        "category_code": 3474821,
+        "brand": 1510289,
+        "price": 0,
+        "user_id": 0,
+        "user_session": 779
+      },
+      "event_types": {
+        "view": 1728331,
+        "cart": 927124,
+        "remove_from_cart": 664655,
+        "purchase": 213176
+      }
+    },
+    {
+      "file": "2020-Jan.csv",
+      "size_bytes": 501792804,
+      "schema": {
+        "event_time": "String",
+        "event_type": "String",
+        "product_id": "Int64",
+        "category_id": "Int64",
+        "category_code": "String",
+        "brand": "String",
+        "price": "Float64",
+        "user_id": "Int64",
+        "user_session": "String"
+      },
+      "summary": {
+        "total_rows": 4264752,
+        "min_event_time": "2020-01-01 00:00:00 UTC",
+        "max_event_time": "2020-01-31 23:59:58 UTC",
+        "unique_users": 410073,
+        "unique_sessions": 965351,
+        "unique_products": 45484,
+        "min_price": -79.37,
+        "max_price": 327.78,
+        "negative_price_rows": 39,
+        "zero_price_rows": 7623
+      },
+      "null_counts": {
+        "event_time": 0,
+        "event_type": 0,
+        "product_id": 0,
+        "category_id": 0,
+        "category_code": 4190033,
+        "brand": 1775630,
+        "price": 0,
+        "user_id": 0,
+        "user_session": 1314
+      },
+      "event_types": {
+        "view": 2037608,
+        "cart": 1148323,
+        "remove_from_cart": 815024,
+        "purchase": 263797
+      }
+    },
+    {
+      "file": "2020-Feb.csv",
+      "size_bytes": 488799986,
+      "schema": {
+        "event_time": "String",
+        "event_type": "String",
+        "product_id": "Int64",
+        "category_id": "Int64",
+        "category_code": "String",
+        "brand": "String",
+        "price": "Float64",
+        "user_id": "Int64",
+        "user_session": "String"
+      },
+      "summary": {
+        "total_rows": 4156682,
+        "min_event_time": "2020-02-01 00:00:01 UTC",
+        "max_event_time": "2020-02-29 23:59:59 UTC",
+        "unique_users": 391055,
+        "unique_sessions": 931668,
+        "unique_products": 48579,
+        "min_price": -79.37,
+        "max_price": 327.78,
+        "negative_price_rows": 37,
+        "zero_price_rows": 71254
+      },
+      "null_counts": {
+        "event_time": 0,
+        "event_type": 0,
+        "product_id": 0,
+        "category_id": 0,
+        "category_code": 4079497,
+        "brand": 1825908,
+        "price": 0,
+        "user_id": 0,
+        "user_session": 1055
+      },
+      "event_types": {
+        "view": 1953586,
+        "cart": 1148694,
+        "remove_from_cart": 812409,
+        "purchase": 241993
+      }
+    }
+  ]
+}

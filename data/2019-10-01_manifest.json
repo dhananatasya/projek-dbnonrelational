@@ -1,0 +1,25 @@
+{
+  "source_file": "2019-Oct.csv",
+  "output_subset_file": "data\\2019-10-01_subset.csv",
+  "date_range_utc": "2019-10-01 00:00:00 UTC .. 2019-10-01 23:59:59 UTC",
+  "min_event_time_in_subset": "2019-10-01 00:00:00 UTC",
+  "max_event_time_in_subset": "2019-10-01 23:59:58 UTC",
+  "rows_before_selection": 4102283,
+  "rows_after_selection": 142414,
+  "selection_ratio_pct": 3.4716,
+  "unique_users": 19230,
+  "unique_sessions_non_null": 29361,
+  "null_user_session_rows": 6,
+  "negative_price_rows": 1,
+  "zero_price_rows": 158,
+  "sessions_spanning_outside_window": 731,
+  "event_type_counts": {
+    "remove_from_cart": 25813,
+    "purchase": 8476,
+    "view": 61209,
+    "cart": 46916
+  },
+  "selection_reason": "Memilih 1 hari penuh pertama (2019-10-01 UTC) dari berkas tunggal 2019-Oct.csv (142.414 baris dari 4.102.283 baris; ~29,3 ribu sesi) agar seluruh tipe event (view, cart, remove_from_cart, purchase), kasus timestamp sama, harga negatif/nol, dan uji beban multi-konkurensi dapat dijalankan deterministik pada perangkat lokal tanpa mencampur berkas antarbulan.",
+  "subset_sha256": "9c6f5797e39e7e4757719ce0c06cb53c5a50e88105328f7da124d619c9916193",
+  "generated_at_utc": "2026-12-16T15:32:49.624287+00:00"
+}
